@@ -15,70 +15,169 @@ const PROFILE = {
 };
 
 const skills = [
-  { name: "C Programming", level: "Learning" },
-  { name: "Python", level: "Learning" },
-  { name: "HTML & CSS", level: "Building" },
-  { name: "JavaScript", level: "Building" },
-  { name: "React", level: "Exploring" },
-  { name: "Flask & APIs", level: "Exploring" },
-  { name: "Git & GitHub", level: "Using" },
-  { name: "Data Structures", level: "Learning" },
+  { name: "Python & FastAPI", level: "AI Backends & APIs", icon: "Py" },
+  { name: "React & TypeScript", level: "Interactive Web Apps", icon: "⚛" },
+  { name: "PyTorch & Vision AI", level: "ResNet · U-Net · Grad-CAM", icon: "◈" },
+  { name: "JavaScript (ES6+)", level: "Frontend & Canvas", icon: "JS" },
+  { name: "Tailwind CSS", level: "Responsive UI Systems", icon: "⌘" },
+  { name: "Three.js & Motion", level: "3D & Framer Motion", icon: "✦" },
+  { name: "Databases & Auth", level: "Supabase · MongoDB · SQLite", icon: "▦" },
+  { name: "Flutter & Git", level: "Cross-Platform & Version Control", icon: "⑂" },
+];
+
+const PROJECT_FILTERS = [
+  "All",
+  "AI & Healthcare",
+  "Full-Stack & Data",
+  "Frontend & Creative",
+  "EdTech & Mobile",
 ];
 
 const projects = [
   {
     number: "01",
-    name: "BedFlow AI",
-    category: "Healthcare · AI · Hackathon",
+    name: "RetinaGuard AI",
+    group: "AI & Healthcare",
+    category: "Healthcare · Deep Learning · Gemma 4",
     description:
-      "A hospital patient-flow and bed-management project designed to help identify operational bottlenecks and support better resource allocation.",
-    tags: ["Python", "React", "FastAPI", "Data"],
-    link: "https://github.com/vikashs292008-debug/BedFlow-AI",
+      "AI-powered retinal screening platform for 5-grade Diabetic Retinopathy classification with ResNet-50 Grad-CAM heatmaps, DRIVE U-Net vessel segmentation, optical quality checks, multilingual Gemma 4 summaries (English, Hindi, Kannada), and ReportLab PDF reports.",
+    tags: ["PyTorch", "FastAPI", "React 19", "Gemma 4", "Grad-CAM"],
+    link: "https://github.com/vikashs292008-debug",
     featured: true,
+    badge: "Flagship AI",
   },
   {
     number: "02",
-    name: "Adaptive Interviewer",
-    category: "AI · Interview Technology",
+    name: "BedFlow-AI (FlowCare AI)",
+    group: "AI & Healthcare",
+    category: "Healthcare · Operations AI · Cypher 2026",
     description:
-      "An interview-assistance concept exploring adaptive questions and camera-based interaction using computer vision.",
-    tags: ["AI", "MediaPipe", "Web"],
-    link: "https://github.com/vikashs292008-debug",
+      "Hospital operations intelligence & bottleneck resolution platform with real-time bed management, predictive analytics, 0–100 priority scoring, cross-dataset causal reasoning, and an immutable staff task audit trail.",
+    tags: ["Python", "FastAPI", "React", "TypeScript", "MongoDB"],
+    link: "https://github.com/vikashs292008-debug/BedFlow-AI",
+    repoLabel: "View BedFlow-AI repo ↗",
+    featured: true,
+    badge: "Hackathon",
   },
   {
     number: "03",
-    name: "NCC Digital Campus",
-    category: "Campus Technology",
+    name: "DreamConnect",
+    group: "Full-Stack & Data",
+    category: "Full-Stack · Safeguarding · ASIP",
     description:
-      "A campus-focused application concept for simplifying NCC attendance and related digital workflows.",
-    tags: ["Web Development", "UI"],
-    link: "https://github.com/vikashs292008-debug",
+      "Safeguarding-first alumni and mentor network featuring an animated Day/Night 3D nature UI, monthly curated digests, double-gated moderated help requests, and a vetted resource library.",
+    tags: ["React", "TypeScript", "Supabase", "Three.js", "Framer Motion"],
+    link: "https://github.com/vikashs292008-debug/alumini-mentor-network",
+    repoLabel: "View DreamConnect repo ↗",
+    featured: true,
+    badge: "ASIP Prototype",
   },
   {
     number: "04",
-    name: "Punch Matrix AI",
-    category: "AI · Project Concept",
+    name: "DataForge AI",
+    group: "Full-Stack & Data",
+    category: "Data Engineering · AI · Mock API",
     description:
-      "An AI-oriented project concept focused on building practical digital experiences.",
-    tags: ["AI", "Problem Solving"],
-    link: "https://github.com/vikashs292008-debug",
+      "Enterprise synthetic data platform combining DataForge Studio, stateful MockAPI Forge REST endpoints, DataTest AI with 15 automated quality checks & fault injection, and a natural-language AI Data Copilot.",
+    tags: ["FastAPI", "Python", "React", "TypeScript", "SQLite"],
+    link: "https://github.com/vikashs292008-debug/hacktoberfest",
+    repoLabel: "View DataForge repo ↗",
+    live: "https://vikashs292008-debug.github.io/hacktoberfest/",
+    featured: true,
+    badge: "Live Demo",
   },
   {
     number: "05",
-    name: "MindfulChat",
-    category: "Web · Conversational Technology",
+    name: "MetaboQuest Content Lab",
+    group: "AI & Healthcare",
+    category: "HealthTech · Content Studio",
     description:
-      "A conversational application concept designed around accessible, supportive digital interactions.",
-    tags: ["Python", "Web", "UI"],
-    link: "https://github.com/vikashs292008-debug",
+      "Evidence-based metabolic health education studio with deterministic synthesis, claim ledger safeguards, JSZip campaign packaging, and HTML5 Canvas 1080×1350 & 1080×1920 image and WebM reel export.",
+    tags: ["React 18", "Tailwind CSS", "Framer Motion", "Canvas", "JSZip"],
+    link: "https://github.com/vikashs292008-debug/steer-club-ps2",
+    repoLabel: "View MetaboQuest repo ↗",
   },
   {
     number: "06",
-    name: "Population Estimation",
-    category: "Numerical Methods",
+    name: "VIKASH TYPE",
+    group: "Frontend & Creative",
+    category: "Web App · Gamification · Telemetry",
     description:
-      "A project exploring population estimation using Newton's backward interpolation.",
-    tags: ["Python", "Mathematics", "Data"],
+      "Monochrome neo-brutalist typing speed arena with timed/word/quote/syntax sprints, real-time net & raw WPM telemetry, Web Audio API synthesized mechanical switch SFX, and exportable 1080×1080 PNG result cards.",
+    tags: ["React", "TypeScript", "Recharts", "Web Audio API", "Framer Motion"],
+    link: "https://github.com/vikashs292008-debug/vikash-type",
+    repoLabel: "View VIKASH TYPE repo ↗",
+  },
+  {
+    number: "07",
+    name: "EquityLens",
+    group: "EdTech & Mobile",
+    category: "EdTech · Analytics · SIP",
+    description:
+      "School sports equity analytics dashboard built to help educators identify simulated access gaps in playground space, equipment, leadership roles, and competition opportunities across Grades 6–9.",
+    tags: ["JavaScript", "HTML & CSS", "Analytics", "Dashboard"],
+    link: "https://github.com/vikashs292008-debug/quityDashboard",
+    repoLabel: "View EquityLens repo ↗",
+  },
+  {
+    number: "08",
+    name: "YouTube X & YouTube 2.0",
+    group: "Frontend & Creative",
+    category: "Frontend · Active Learning · RWD",
+    description:
+      "Zero-backend, distraction-aware video streaming and active-learning prototype featuring Focus Mode, structured courses, timestamped study notebooks, local creator uploads, and Digital Wellbeing analytics.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
+    link: "https://github.com/vikashs292008-debug/youtube-X",
+    repoLabel: "View YouTube X repo ↗",
+  },
+  {
+    number: "09",
+    name: "KLING AI 2.0 Studio",
+    group: "Frontend & Creative",
+    category: "Creative AI · Video Studio UI",
+    description:
+      "Next-generation AI video generation studio interface featuring Story-to-Video, Text-to-Video, Image-to-Video, Motion Brush controls, lip-sync & video extension modals, and a live generation queue.",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    link: "https://github.com/vikashs292008-debug",
+  },
+  {
+    number: "10",
+    name: "NCC Cadre Core",
+    group: "EdTech & Mobile",
+    category: "Campus Tech · Unit Portal",
+    description:
+      "Dual-portal NCC cadet attendance and unit management web application with dedicated ANO Teacher and Cadet Student portals, attendance workflows, and unit tracking.",
+    tags: ["React 18", "Tailwind CSS", "Vite"],
+    link: "https://github.com/vikashs292008-debug",
+  },
+  {
+    number: "11",
+    name: "FreshBasket",
+    group: "Full-Stack & Data",
+    category: "E-Commerce · Web App",
+    description:
+      "Online grocery and daily essentials storefront with category filtering, product detail modals, slide-over cart drawer, live delivery tracker, and an interactive admin dashboard.",
+    tags: ["React 18", "Tailwind CSS", "Context API", "Vite"],
+    link: "https://github.com/vikashs292008-debug",
+  },
+  {
+    number: "12",
+    name: "NutriFit AI",
+    group: "AI & Healthcare",
+    category: "Health & Fitness · Calculator",
+    description:
+      "Smart macro and workout assistant that calculates protein, calories, and tailored workout routines by name for weight gain, weight loss, and maintenance goals.",
+    tags: ["JavaScript", "Vite", "HTML & CSS", "Lucide"],
+    link: "https://github.com/vikashs292008-debug",
+  },
+  {
+    number: "13",
+    name: "XOX Game",
+    group: "EdTech & Mobile",
+    category: "Mobile · Cross-Platform · Flutter",
+    description:
+      "Cross-platform Tic-Tac-Toe mobile and web game built with Flutter and Dart targeting Android, iOS, Web, and Desktop.",
+    tags: ["Flutter", "Dart", "Cross-Platform"],
     link: "https://github.com/vikashs292008-debug",
   },
 ];
@@ -239,11 +338,28 @@ h2 { margin: 12px 0 0; font-size: clamp(32px, 4vw, 52px); letter-spacing: -.06em
 .skill-icon { color: var(--green); font-size: 20px; }
 .skill strong { display: block; margin-top: 15px; font-size: 12px; }
 .skill small { display: block; margin-top: 6px; color: var(--muted); font-size: 10px; }
+.filter-bar {
+  display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 24px;
+}
+.filter-btn {
+  padding: 9px 15px; border-radius: 999px; border: 1px solid var(--line);
+  background: rgba(9,24,13,.65); color: var(--muted); font-size: 11px;
+  font-weight: 700; cursor: pointer; transition: .2s ease;
+}
+.filter-btn:hover { border-color: rgba(164,255,181,.45); color: var(--white); }
+.filter-btn.active {
+  background: var(--green); color: #07110b; border-color: var(--green);
+}
 .project-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
 .project {
-  position: relative; padding: 25px; border: 1px solid var(--line);
-  border-radius: 20px; background: rgba(9,24,13,.76); overflow: hidden;
+  position: relative; display: flex; flex-direction: column; padding: 25px;
+  border: 1px solid var(--line); border-radius: 20px;
+  background: rgba(9,24,13,.76); overflow: hidden;
   transition: transform .3s ease, border-color .3s ease;
+}
+.project.featured {
+  border-color: rgba(164,255,181,.32);
+  background: linear-gradient(155deg, rgba(164,255,181,.08), rgba(9,24,13,.82) 48%);
 }
 .project::before {
   content: ""; position: absolute; width: 180px; height: 180px;
@@ -251,14 +367,28 @@ h2 { margin: 12px 0 0; font-size: clamp(32px, 4vw, 52px); letter-spacing: -.06em
   background: rgba(164,255,181,.09); filter: blur(10px);
 }
 .project:hover { transform: translateY(-5px); border-color: rgba(164,255,181,.45); }
-.project-top { display: flex; justify-content: space-between; gap: 15px; align-items: center; }
+.project-top { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.project-meta-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 .project-number { color: var(--green); font: 12px 'DM Mono', monospace; }
+.project-badge {
+  padding: 4px 9px; border-radius: 999px; background: rgba(164,255,181,.14);
+  border: 1px solid rgba(164,255,181,.32); color: var(--green);
+  font: 9px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .06em;
+}
 .project-category { color: var(--muted); font-size: 10px; text-align: right; }
-.project h3 { font-size: 22px; margin: 25px 0 10px; letter-spacing: -.04em; }
-.project p { min-height: 70px; color: #b8cabb; font-size: 12px; line-height: 1.9; }
+.project h3 { font-size: 22px; margin: 20px 0 10px; letter-spacing: -.04em; }
+.project p { flex: 1; min-height: 70px; color: #b8cabb; font-size: 12px; line-height: 1.9; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 18px 0 22px; }
 .tag { padding: 7px 10px; border: 1px solid var(--line); border-radius: 20px; color: #c8e4ce; font-size: 10px; }
+.project-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: auto; }
 .project-link { display: inline-flex; gap: 8px; align-items: center; color: var(--green); font-size: 11px; font-weight: 800; }
+.project-live {
+  display: inline-flex; gap: 6px; align-items: center; padding: 6px 12px;
+  border-radius: 999px; background: rgba(164,255,181,.14);
+  border: 1px solid rgba(164,255,181,.38); color: var(--green);
+  font-size: 11px; font-weight: 800; transition: .2s ease;
+}
+.project-live:hover { background: var(--green); color: #07110b; }
 .timeline { display: grid; grid-template-columns: 20px 1fr; gap: 18px; max-width: 760px; }
 .timeline-line { position: relative; display: flex; justify-content: center; }
 .timeline-line::before { content: ""; position: absolute; top: 10px; bottom: -30px; width: 1px; background: rgba(164,255,181,.3); }
@@ -339,9 +469,15 @@ h2 { margin: 12px 0 0; font-size: clamp(32px, 4vw, 52px); letter-spacing: -.06em
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [showTop, setShowTop] = useState(false);
+  const [activeFilter, setActiveFilter] = useState("All");
+
+  const filteredProjects =
+    activeFilter === "All"
+      ? projects
+      : projects.filter((project) => project.group === activeFilter);
 
   useEffect(() => {
-    const elements = document.querySelectorAll(".reveal");
+    const elements = document.querySelectorAll(".reveal:not(.visible)");
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -351,18 +487,18 @@ function App() {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.08 }
     );
 
     elements.forEach((el) => observer.observe(el));
 
+    return () => observer.disconnect();
+  }, [activeFilter]);
+
+  useEffect(() => {
     const handleScroll = () => setShowTop(window.scrollY > 500);
     window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const closeMenu = () => setMenuOpen(false);
@@ -514,20 +650,20 @@ function App() {
               </div>
               <div className="stats">
                 <div className="panel stat">
-                  <strong>01</strong>
-                  <span>Computer Science Engineering</span>
+                  <strong>{projects.length}</strong>
+                  <span>Projects built across AI, Web & Mobile</span>
                 </div>
                 <div className="panel stat">
                   <strong>AI + Web</strong>
-                  <span>Areas I'm exploring</span>
+                  <span>Healthcare, Data & Full-Stack Systems</span>
                 </div>
                 <div className="panel stat">
-                  <strong>Build</strong>
-                  <span>Learn by creating projects</span>
+                  <strong>3D + UI</strong>
+                  <span>Interactive React, Canvas & Three.js</span>
                 </div>
                 <div className="panel stat">
                   <strong>Grow</strong>
-                  <span>Consistent learning mindset</span>
+                  <span>Hackathons & hands-on engineering</span>
                 </div>
               </div>
             </div>
@@ -539,20 +675,17 @@ function App() {
             <div className="section-head reveal">
               <div>
                 <div className="kicker">02 / Technical toolkit</div>
-                <h2>Skills I'm growing.</h2>
+                <h2>Skills & stack.</h2>
               </div>
               <p className="section-intro">
-                A snapshot of the technologies I have been learning and
-                experimenting with. Skill levels are intentionally described
-                as learning stages, not certifications.
+                Technologies and frameworks I actively use to build AI platforms,
+                data engineering tools, full-stack web apps, and interactive UIs.
               </p>
             </div>
             <div className="skill-grid reveal">
-              {skills.map((skill, index) => (
+              {skills.map((skill) => (
                 <div className="skill" key={skill.name}>
-                  <span className="skill-icon">
-                    {["⌘", "Py", "〈〉", "JS", "⚛", "API", "⑂", "▦"][index]}
-                  </span>
+                  <span className="skill-icon">{skill.icon}</span>
                   <strong>{skill.name}</strong>
                   <small>{skill.level}</small>
                 </div>
@@ -565,24 +698,52 @@ function App() {
           <div className="container">
             <div className="section-head reveal">
               <div>
-                <div className="kicker">03 / Selected work</div>
-                <h2>Ideas into projects.</h2>
+                <div className="kicker">03 / All work ({projects.length})</div>
+                <h2>Ideas into shipped projects.</h2>
               </div>
               <p className="section-intro">
-                A selection of projects and concepts I have explored. Open the
-                links to see my GitHub profile and available source code.
+                Every project I have built across AI/healthcare, data engineering,
+                full-stack platforms, creative studios, EdTech, and mobile.
               </p>
             </div>
+            <div className="filter-bar reveal" role="tablist" aria-label="Project categories">
+              {PROJECT_FILTERS.map((filter) => {
+                const count =
+                  filter === "All"
+                    ? projects.length
+                    : projects.filter((p) => p.group === filter).length;
+                return (
+                  <button
+                    key={filter}
+                    type="button"
+                    role="tab"
+                    aria-selected={activeFilter === filter}
+                    className={`filter-btn ${activeFilter === filter ? "active" : ""}`}
+                    onClick={() => setActiveFilter(filter)}
+                  >
+                    {filter} ({count})
+                  </button>
+                );
+              })}
+            </div>
             <div className="project-grid">
-              {projects.map((project) => (
-                <article className="project reveal" key={project.number}>
+              {filteredProjects.map((project) => (
+                <article
+                  className={`project reveal ${project.featured ? "featured" : ""}`}
+                  key={project.number}
+                >
                   <div className="project-top">
                     <span className="project-number">
                       / {project.number}
                     </span>
-                    <span className="project-category">
-                      {project.category}
-                    </span>
+                    <div className="project-meta-right">
+                      {project.badge && (
+                        <span className="project-badge">{project.badge}</span>
+                      )}
+                      <span className="project-category">
+                        {project.category}
+                      </span>
+                    </div>
                   </div>
                   <h3>{project.name}</h3>
                   <p>{project.description}</p>
@@ -591,16 +752,26 @@ function App() {
                       <span className="tag" key={tag}>{tag}</span>
                     ))}
                   </div>
-                  <a
-                    className="project-link"
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    {project.featured
-                      ? "View BedFlow AI repository ↗"
-                      : "Explore GitHub ↗"}
-                  </a>
+                  <div className="project-links">
+                    {project.live && (
+                      <a
+                        className="project-live"
+                        href={project.live}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Live Demo ↗
+                      </a>
+                    )}
+                    <a
+                      className="project-link"
+                      href={project.link}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {project.repoLabel || "GitHub Profile ↗"}
+                    </a>
+                  </div>
                 </article>
               ))}
             </div>
